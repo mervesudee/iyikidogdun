@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8d102e">
+  <title>İyi ki doğdun bitanem ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}
+    :root{--wine:#8d102e;--red:#c51e48;--pink:#ffe0e8;--cream:#fff8f7}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:#4c1022;font-family:Poppins,Arial,sans-serif;background:linear-gradient(140deg,#fff7f7,#ffe3e9 45%,#fff4ed);overflow-x:hidden}
+    .hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"♥";position:absolute;color:#e54b72;opacity:.12;font-size:clamp(130px,30vw,300px);animation:float 6s ease-in-out infinite}
+    .hero:before{top:2%;left:-8%}.hero:after{bottom:-8%;right:-6%;animation-delay:2s}
+    .hero-card{position:relative;z-index:1;max-width:760px;background:#ffffffb8;border:1px solid #fff;border-radius:30px;padding:clamp(28px,6vw,58px);box-shadow:0 20px 70px #8d102e20;backdrop-filter:blur(8px)}
+    .eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:12px;color:#a63857}
+    h1,h2{font-family:"Playfair Display",Georgia,serif}
+    h1{font-size:clamp(38px,9vw,76px);line-height:1.08;margin:18px 0;color:var(--wine)}
+    .sub{font-size:clamp(14px,3.5vw,18px);line-height:1.8;color:#7c344a}
+    button{border:0;border-radius:999px;padding:16px 28px;font:600 15px Poppins;cursor:pointer;color:white;background:linear-gradient(135deg,#b91440,#ed557a);box-shadow:0 10px 25px #c51e4835;transition:transform .2s}
+    button:hover{transform:translateY(-3px)}
+    .heart{font-size:24px;margin:16px}
+    #surprise{display:none}
+    .message{max-width:900px;margin:0 auto;padding:64px 22px 40px;text-align:center}
+    .message h2{font-size:clamp(30px,7vw,52px);color:var(--wine);margin:0 0 28px}
+    .letter{background:#fff9f9d9;border:1px solid white;border-radius:24px;padding:clamp(22px,5vw,45px);box-shadow:0 12px 35px #8d102e12;font-size:clamp(15px,3.7vw,18px);line-height:2;color:#6c243b}
+    .gallery{max-width:1100px;margin:auto;padding:20px 20px 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+    .photo-card{background:white;padding:12px 12px 18px;border-radius:20px;box-shadow:0 12px 30px #7e183015;transition:transform .25s;overflow:hidden}
+    .photo-card:hover{transform:translateY(-5px) rotate(-.4deg)}
+    .photo-card img{display:block;width:100%;height:auto;max-height:650px;object-fit:cover;border-radius:13px}
+    .caption{text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:23px;color:#b21b43;padding:17px 5px 3px}
+    .ending{text-align:center;padding:65px 20px 90px;background:linear-gradient(135deg,#7c0d2a,#c51e48);color:white}
+    .ending h2{font-size:clamp(38px,9vw,78px);line-height:1.1;margin:0 auto;max-width:950px;text-shadow:0 4px 20px #4a061a50}
+    .ending p{font-size:24px;margin-top:25px}
+    .small{font-size:12px;opacity:.75;margin-top:35px}
+    .floating-heart{position:fixed;bottom:-30px;z-index:10;pointer-events:none;animation:rise 5s linear forwards}
+    @keyframes float{50%{transform:translateY(-25px) rotate(8deg)}}
+    @keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+    @media(max-width:520px){.gallery{grid-template-columns:1fr;gap:18px}.photo-card img{max-height:none}.message{padding-top:45px}}
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-card">
+      <div class="eyebrow">Bugün senin günün • ❤️</div>
+      <h1>İyi ki doğdun<br>bitanem!</h1>
+      <p class="sub">Sana minicik bir sürpriz hazırladım.<br>Hazırsan kalbine dokun…</p>
+      <div class="heart">❤️ ✨ ❤️</div>
+      <button id="openBtn">Sürprizini aç 💌</button>
+    </div>
+  </section>
+
+  <main id="surprise">
+    <section class="message">
+      <h2>Canım güllümmm ❤️</h2>
+      <div class="letter">
+        İyi doğdun bitanem iyiki seni tanımışım sen benim kardeşim dostum herşeyimsin nice beraber yıllarımıza seni çok seviyorum hep mutlu ol hep mutlu olalım gönlüne göre yeni bir yaş yeni bi sene ben iyi kötü zor kolay her an her şekilde senin yanındayım bil ki hep öyle olcam seni çok çok çoooook seviyorumm benim canım güllümmmmmmm doğum günün kutlu olsunn🫂🫶🏻😘💋🤍😍🎊❤️‍🔥🎂
+      </div>
+      <p style="font-size:25px;margin-top:25px">Seninle biriktirdiğimiz güzel anılar… 🥹❤️</p>
+    </section>
+
+    <section class="gallery" aria-label="Birlikte güzel anılarımız">
+      <div class="photo-card"><img src="assets/foto1.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto2.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto3.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto4.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto5.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto6.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+      <div class="photo-card"><img src="assets/foto7.jpg" alt="Birlikte çekilmiş fotoğrafımız"><div class="caption">İyi ki sen😘</div></div>
+    </section>
+
+    <section class="ending">
+      <h2>Sonsuza denk<br>yanımda kalırsın olurya ❤️</h2>
+      <p>İyi ki varsın, iyi ki benim canımsın. 🫂</p>
+      <div class="small">Senin için, kocaman sevgimle ❤️</div>
+    </section>
+  </main>
+
+  <audio id="music" src="assets/olurmusya.mp3" loop preload="auto"></audio>
+  <script>
+    const openBtn = document.getElementById('openBtn');
+    const surprise = document.getElementById('surprise');
+    const music = document.getElementById('music');
+    openBtn.addEventListener('click', async () => {
+      surprise.style.display = 'block';
+      openBtn.textContent = 'Sürpriz açıldı ❤️';
+      openBtn.disabled = true;
+      try { await music.play(); } catch(e) { /* Tarayıcı izin vermezse sayfa yine açılır. */ }
+      surprise.scrollIntoView({behavior:'smooth'});
+      for(let i=0;i<18;i++) setTimeout(makeHeart,i*180);
+    });
+    function makeHeart(){
+      const h=document.createElement('div');h.className='floating-heart';h.textContent=['❤️','💖','💕','💗'][Math.floor(Math.random()*4)];
+      h.style.left=Math.random()*100+'vw';h.style.fontSize=(18+Math.random()*24)+'px';h.style.animationDuration=(3.5+Math.random()*3)+'s';
+      document.body.appendChild(h);setTimeout(()=>h.remove(),7000);
+    }
+  </script>
+</body>
+</html>
